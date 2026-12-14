@@ -1,0 +1,11 @@
+services:
+  rag-backend:
+    build: .
+    container_name: rag-backend
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+    restart: unless-stopped

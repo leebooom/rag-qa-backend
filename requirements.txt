@@ -1,0 +1,21 @@
+# Web 框架与服务
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
+# 大模型 / Embedding 客户端（OpenAI 兼容协议，可接豆包、通义、DeepSeek 等）
+openai>=1.30
+
+# 配置与数据校验
+pydantic>=2.7
+pydantic-settings>=2.2
+python-dotenv>=1.0
+
+# 向量运算（手写余弦相似度，不依赖 FAISS）
+numpy>=1.26
+
+# PDF 文档解析（txt/md 无需额外依赖）
+pypdf>=4.2
+
+# 测试
+pytest>=8.0
